@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "start": "npx --yes serve public",
-    "test": "node test/rounds.js 2 && node test/rounds.js 3 && node test/rounds.js 4 && node test/opening.js 4"
+    "test": "node test/rounds.js 2 && node test/rounds.js 3 && node test/rounds.js 4 && node test/opening.js 4 && node test/teams.js"
   },
   "devDependencies": {
     "aedes": "0.51.3",
