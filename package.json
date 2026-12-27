@@ -1,0 +1,13 @@
+{
+  "name": "domino-dz",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve public",
+    "test": "node test/rounds.js 2 && node test/rounds.js 3 && node test/rounds.js 4 && node test/opening.js 4"
+  },
+  "devDependencies": {
+    "aedes": "0.51.3",
+    "playwright": "^1.50.0",
+    "ws": "^8.23.4"
+  }
+}
